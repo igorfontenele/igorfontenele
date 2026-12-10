@@ -1,10 +1,5 @@
-**Igor Fontenele** — software developer, Belém, Brazil.
+Software engineer · Belém, Brazil
 
-Go · TypeScript · PHP · Python  
-Laravel · Livewire · Tailwind  
-PostgreSQL · MongoDB · Redis  
-AWS · Docker · Linux
+Go · TypeScript · PHP · Python · PostgreSQL · AWS
 
-Building with Claude and Claude Code.
-
-MIT xPRO — Designing and Building AI Products and Services, 2024
+MIT xPRO, AI Products and Services (2024)
