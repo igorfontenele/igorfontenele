@@ -1,20 +1,30 @@
-### Hi there, I'm Igor Fontenele 👋
+# Igor Fontenele
 
-Happy to see you here!
+Software developer based in Belém, Brazil. I build full-stack web systems end to end — data model, back end, interface and deploy — and I use AI as a daily part of how I design and ship software.
 
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=igorfontenele&layout=compact&theme=gruvbox)](https://github.com/igorfontenele/github-readme-stats)
- -->
-<!--
-**igorfontenele/igorfontenele** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work with
 
-Here are some ideas to get you started:
+| | |
+|---|---|
+| **Back end** | PHP · Laravel · Livewire · Octane / RoadRunner · queues and scheduled jobs |
+| **Front end** | Tailwind CSS · Alpine.js · Blade · JavaScript |
+| **Data** | PostgreSQL · MongoDB · Redis · SQLite |
+| **Infra** | Docker · Railway · GitHub Actions · Linux |
+| **Integrations** | REST APIs · webhooks · OAuth2 · mTLS · payment, banking and e-commerce platforms |
+| **Scripting & analysis** | Python · SQL · forecasting and backtesting on business data |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## AI
+
+- **Claude and Claude Code** are part of my everyday workflow: agentic coding, code review, data analysis and automation, with MCP servers connecting the model to the tools I use.
+- I care about the product side of AI as much as the code: where a model actually helps, how to evaluate it, and how to keep a human in the loop.
+
+## Education
+
+**MIT xPRO — Massachusetts Institute of Technology**
+Designing and Building AI Products and Services · Executive Education (non-degree) · 2024
+
+## How I like to work
+
+- Ship small, verify against real data, then iterate.
+- Dense, clear interfaces over decoration.
+- Tests and backtests before trusting a number.
