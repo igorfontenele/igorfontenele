@@ -9,7 +9,7 @@ Software developer based in Belém, Brazil. I build full-stack web systems end t
 | **Back end** | PHP · Laravel · Livewire · Octane / RoadRunner · queues and scheduled jobs |
 | **Front end** | Tailwind CSS · Alpine.js · Blade · JavaScript |
 | **Data** | PostgreSQL · MongoDB · Redis · SQLite |
-| **Infra** | Docker · Railway · GitHub Actions · Linux |
+| **Infra** | Docker · Railway · Linux |
 | **Integrations** | REST APIs · webhooks · OAuth2 · mTLS · payment, banking and e-commerce platforms |
 | **Scripting & analysis** | Python · SQL · forecasting and backtesting on business data |
 
