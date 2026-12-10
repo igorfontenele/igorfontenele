@@ -1,5 +1,5 @@
 Software engineer · Belém, Brazil
 
-Go · TypeScript · PHP · Python · PostgreSQL · AWS
+<kbd>Go</kbd> <kbd>TypeScript</kbd> <kbd>PHP</kbd> <kbd>Python</kbd> <kbd>PostgreSQL</kbd> <kbd>AWS</kbd>
 
-MIT xPRO, AI Products and Services (2024)
+<sub>MIT xPRO · AI Products and Services · 2024</sub>
